@@ -2,7 +2,7 @@
 
 Catálogo completo de skills de Gostt para Odismar, listo para instalar en otra IA.
 
-**Total: 424 skills + 25 repositorios.**
+**Total: 461 skills + 37 repositorios.**
 
 Cada skill es una carpeta con su `SKILL.md` (formato estándar con frontmatter
 `name`/`description`, compatible con Claude Code y con Muse) y los archivos que
@@ -24,10 +24,10 @@ la acompañan (scripts, referencias, plantillas).
 | Origen | Skills |
 |---|---:|
 | ECC (harness v2.2.3) | 323 |
-| Propias / adaptadas | 86 |
+| Propias / adaptadas | 123 |
 | Cuarentena | 2 |
 | Por herramienta o repo | 13 |
-| **Total** | **424** |
+| **Total** | **461** |
 
 ## Ojo con estas excepciones
 
@@ -43,4 +43,4 @@ la acompañan (scripts, referencias, plantillas).
 - Las credenciales (API keys, logins) NO van en este repo: están en el Secure
   Vault o en la configuración de cada herramienta.
 
-Generado: 26 Nov 2026 · Fuente: `skills-catalog.json`.
+Generado: 28 Nov 2026 · Fuente: `skills-catalog.json`.
