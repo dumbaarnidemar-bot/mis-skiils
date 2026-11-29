@@ -1,0 +1,5 @@
+name: "ad-creative"
+title: "Creatividad de anuncios"
+description: "Genera, itera y escala creatividad de anuncios a escala: titulares, descripciones y textos por ángulo y plataforma, con validación de límites de caracteres. Úsala cuando Odismar pida variaciones de anuncios o titulares."
+category: "Work and knowledge"
+include_in_prompt: true

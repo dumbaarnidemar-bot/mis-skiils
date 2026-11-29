@@ -1,0 +1,5 @@
+name: "ai-tattoo-generator"
+title: "Generar tatuajes y stencil con IA"
+description: "Genera diseños de tatuaje con IA, convierte un diseño en stencil para tatuar y edita fotos para tatuaje sin inventar rostros ni personas, usando el repositorio AI Tattoo Generator copiado en el espacio de trabajo."
+category: "Work and knowledge"
+include_in_prompt: true

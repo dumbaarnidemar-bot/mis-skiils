@@ -1,0 +1,5 @@
+name: "analytics"
+title: "Analítica y medición"
+description: "Diseña planes de medición, eventos, embudos y UTM, y revisa lo que sí se puede medir con los conectores existentes. Úsala cuando Odismar pregunte cómo saber si algo funciona o cómo medir resultados."
+category: "Work and knowledge"
+include_in_prompt: true

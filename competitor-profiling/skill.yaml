@@ -1,0 +1,5 @@
+name: "competitor-profiling"
+title: "Perfil de competidores"
+description: "Investiga competidores desde sus URLs públicas y produce perfiles estructurados comparables (posicionamiento, precios, contenido y fortalezas) con sus datos en bruto guardados."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "ab-testing"
+title: "Tests A/B y experimentación"
+description: "Planea, diseña y analiza tests A/B con rigor estadístico: hipótesis, tamaño de muestra, métricas, análisis y programa continuo de experimentos."
+category: "Work and knowledge"
+include_in_prompt: true

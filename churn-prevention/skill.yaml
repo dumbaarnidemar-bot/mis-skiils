@@ -1,0 +1,5 @@
+name: "churn-prevention"
+title: "Prevención de cancelaciones (churn)"
+description: "Reduce cancelaciones voluntarias e involuntarias con flujos de cancelación, ofertas de rescate, retención proactiva y recuperación de pagos fallidos."
+category: "Work and knowledge"
+include_in_prompt: true

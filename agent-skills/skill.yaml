@@ -1,0 +1,5 @@
+name: "agent-skills"
+title: "Habilidades de agentes desde GitHub"
+description: "Selecciona y reutiliza agentes y skills de tres catálogos de GitHub para revisar guiones y apoyar el proyecto El Peso Rinde Más, sin publicar nada sin aprobación."
+category: "Work and knowledge"
+include_in_prompt: true
