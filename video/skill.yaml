@@ -1,0 +1,5 @@
+name: "video"
+title: "Video"
+description: "Crea y produce contenido de video con IA, avatares y frameworks programáticos: guiones, formatos y flujos de producción. Úsala cuando Odismar pida un video fuera de los Reels diarios del proyecto."
+category: "Work and knowledge"
+include_in_prompt: true

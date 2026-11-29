@@ -1,0 +1,5 @@
+name: "upscayl-photo-upscaling"
+title: "Ampliar fotos con Upscayl"
+description: "Amplía fotos de baja resolución con Upscayl y sus modelos de inteligencia artificial, sin inventar rostros ni detalles que no estén en la foto original, usando el repositorio copiado en el espacio de trabajo."
+category: "Work and knowledge"
+include_in_prompt: true

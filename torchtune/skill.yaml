@@ -1,0 +1,5 @@
+name: "torchtune"
+title: "Post-entrenamiento de LLMs en PyTorch puro con torchtune"
+description: "Usa torchtune instalado localmente (v0.7.0, CLI `tune`, solo CPU) para entender y experimentar con recetas de fine-tuning de LLMs (SFT, LoRA, DPO, PPO, cuantización) en PyTorch puro; para afinar de verdad, LlamaFactory."
+category: "Work and knowledge"
+include_in_prompt: true

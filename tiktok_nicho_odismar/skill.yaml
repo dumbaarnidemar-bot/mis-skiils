@@ -1,0 +1,23 @@
+name: tiktok_nicho_odismar
+title: TikTok Niche Videos for Odismar
+description: Make exclusive identification-only TikTok videos for Odismar's @intenso2045 stress and depression niche in the current La Chica Sola style, with full detailed prompts per scene, real human voices only, without a help line and without inferring the niche from view counts.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 4157ddb7
+  - 895593cc
+  - 10271f4d
+  - 42d0684a
+  - effe9bf0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: 'In the next 14 days, no TikTok niche scene burns two immediate retries on a 503: every 503 on a niche scene generation is followed by a pause of about 30 minutes before the next attempt, and no scene fails twice in a row without a pause between attempts.'
+    window_days: 14
+  needs_review: false
+  rationale: 'The video engine returned 503s on TikTok niche scenes in a repeated pattern: V25 scenes 2, 4 and 5 failed with 503 on 2026-11-27, scene 5 failed twice on immediate retry, and a 30-minute pause then succeeded on the first try (msgs 4157ddb7, 895593cc, 10271f4d); V26 followed the same pattern (msgs 42d0684a, effe9bf0), described as the same saturation seen on 23-24 Nov. Neither the managed tiktok_nicho_odismar skill, read in full this turn, nor video-metodo-wan2gp states any retry rule, so the agent had no instruction to pause and burned attempts on immediate retries. Adding a 30-minute pause before retrying only the failed scene, in the managed skill that governs niche generation, addresses that exact waste. video-metodo-wan2gp is not managed by this loop so it cannot be updated here. Other candidates were rejected: the TikTok evening-before approval gate is already codified in this skill and inside its measurement window (review_after 2026-12-11); the El Peso Rinde Mas Day 18 off-by-one was a single incident with unknown root cause and no repeat; the Instagram approval-card expiry is moot under the 28 Nov no-approval rule for El Peso Rinde Mas; the long tool-failure list carries only tool plus call id with no error text tying any failure to a reusable method; and the repeated handoff suppressions (memory 48, relationships 27) are idle-loop suppression with no evidence of harm, so no cadence change is proposed. The Rescate WhatsApp validation outcome is not in this window and its skill was created 2026-11-28, so it is not judged yet.'
+  review_after: 2026-12-12T15:07:22.867598+00:00
+  reviewed_at: 2026-11-28T15:07:22.867598+00:00
+  run_id: sirun_c4aa55446f804e228c077ea79a40cd59

@@ -1,0 +1,5 @@
+name: "transformers"
+title: "Transformers de Hugging Face: modelos listos para usar"
+description: "Usa Transformers instalado localmente (5.23.0 + torch CPU) para correr modelos preentrenados de texto, visión y audio con la misma interfaz, y como base de LlamaFactory y torchtune."
+category: "Work and knowledge"
+include_in_prompt: true

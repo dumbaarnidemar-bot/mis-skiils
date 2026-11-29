@@ -1,0 +1,5 @@
+name: "voicestudio"
+title: "VoiceStudio: clonar voces y generar voz (OmniVoice)"
+description: "Usa VoiceStudio instalado localmente (backend FastAPI, motor OmniVoice, CPU) para clonar la voz de Odismar y generar audio con ella, sin la app Electron."
+category: "Work and knowledge"
+include_in_prompt: true
