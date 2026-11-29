@@ -1,0 +1,5 @@
+name: "launch"
+title: "Lanzamientos"
+description: "Planea el lanzamiento de una guía, una función de Tinta IA o un servicio nuevo: fases, canales propios, alquilados y prestados, checklist del día del lanzamiento y seguimiento. Úsala cuando Odismar diga que va a lanzar algo o pregunte cómo anunciarlo."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "krita-photo-editing"
+title: "Edición de fotos y pintura digital con Krita"
+description: "Edita fotos y crea pintura digital con Krita de forma fiel, sin inventar nada, con mejora de luz, color y nitidez y desenfoque de fondo, usando el repositorio Krita copiado en el espacio de trabajo."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "faceless-video"
+title: "Video sin rostro de guion a Reel"
+description: "Convierte un guion aprobado en un Reel vertical de 30 a 60 segundos con voz, archivo libre y subtítulos, sin publicar nada sin aprobación."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "cro"
+title: "Optimización de la tasa de conversión (CRO)"
+description: "Analiza páginas y formularios y da recomendaciones accionables para mejorar la conversión: propuesta de valor, titulares, CTA, confianza y fricción."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "emails"
+title: "Secuencias de email y campañas drip"
+description: "Diseña secuencias de email (bienvenida, nutrición, onboarding, reactivación y post-compra) y prepara su envío con Gmail y Zapier, con aprobación de Odismar antes de enviar."
+category: "Work and knowledge"
+include_in_prompt: true

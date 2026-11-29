@@ -1,0 +1,5 @@
+name: "craft-anything"
+title: "Estudiar y reconstruir cualquier app con Craft Anything"
+description: "Usa el motor Craft Anything instalado localmente (v0.6.1, 323 herramientas CLI) para estudiar, inventariar y comparar apps, sitios y juegos en sala limpia, y para verificar clones con la misma disciplina que la skill Replica."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "llamafactory"
+title: "LlamaFactory: afinar modelos de lenguaje sin código"
+description: "Usa LlamaFactory instalado localmente (0.9.6.dev0, CPU) para afinar, evaluar y chatear con más de 100 LLMs y VLMs, con CLI y Web UI, como marco principal de fine-tuning."
+category: "Work and knowledge"
+include_in_prompt: true

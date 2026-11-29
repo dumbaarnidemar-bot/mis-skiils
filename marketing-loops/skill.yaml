@@ -1,0 +1,5 @@
+name: "marketing-loops"
+title: "Loops de marketing"
+description: "Monta flujos de marketing recurrentes y automatizables (revisión semanal, vigilancia de churn, refresco de contenido) con cadencia, autoverificación y checkpoint humano."
+category: "Work and knowledge"
+include_in_prompt: true

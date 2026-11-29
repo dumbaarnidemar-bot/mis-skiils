@@ -1,0 +1,5 @@
+name: "gimp-photo-editing"
+title: "Edición de fotos con GIMP"
+description: "Edita fotos con GIMP de forma fiel, sin inventar nada, con mejora de luz, color y nitidez y desenfoque de fondo, usando el repositorio GIMP copiado en el espacio de trabajo."
+category: "Work and knowledge"
+include_in_prompt: true

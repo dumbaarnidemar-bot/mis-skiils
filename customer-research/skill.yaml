@@ -1,0 +1,5 @@
+name: "customer-research"
+title: "Investigación de clientes"
+description: "Investiga lo que los clientes piensan, sienten y dicen: analiza entrevistas, encuestas y reseñas, busca en comunidades en línea y sintetiza temas, citas reales y personas sin inventar datos."
+category: "Work and knowledge"
+include_in_prompt: true
