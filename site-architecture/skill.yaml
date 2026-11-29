@@ -1,0 +1,5 @@
+name: "site-architecture"
+title: "Arquitectura de un sitio web"
+description: "Planea la jerarquía de páginas, la navegación, la estructura de URLs y los enlaces internos de un sitio, con árbol, mapa visual y plan de redirecciones."
+category: "Work and knowledge"
+include_in_prompt: true

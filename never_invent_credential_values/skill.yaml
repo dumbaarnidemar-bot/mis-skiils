@@ -1,0 +1,21 @@
+name: never_invent_credential_values
+title: Never Invent Credential Values
+description: Quote only login links, codes, tokens, and OTP values returned by a system, and say when none was returned.
+category: Privacy
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-e9a0ae44 (2026-11-24T07:52:04Z)
+  - message 6020ed8c
+  - 'MEMORY.md: NUNCA inventar valores de tokens/enlaces'
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No repeat correction by Odismar about an invented token, link, OTP, or code in the next 14 days of login or verification work, and each login or verification value shown is traceable to tool output or an admin API response.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-11-24 the assistant sent Odismar an invented login link for the red-social app and admitted at 2026-11-24T07:52:04Z in assistant-msg-e9a0ae44 that the link it had passed did not work because it had put in an invented one. The correct fix used the admin API generateLink, which returned a visible 8-digit email_otp, after which the user dumbaar_21 in message 6020ed8c logged in and the admin flag was verified true. MEMORY.md already records the lesson as NUNCA inventar valores de tokens/enlaces, but memory alone did not prevent the fabrication, in the same way the standing never-invent rule did not prevent the Casa Bell text fabrication that earned the managed photo_text_and_live_site_check skill. Skill searches found no skill covering this: token and verification searches returned unrelated token-card, framework verification loops, and no Supabase auth skill, and a connector search found no Supabase connector, while the two managed skills read in this audit cover photo text and the TikTok niche only. This narrow skill adds the missing workflow rule for any login, OTP, magic link, or token value. Other candidates were rejected: the Muse Video 502 and 503 outage is an external service failure with retries already happening, the two failed cron runs carry only the generic work-not-finished error with no repeat pattern, the Supabase trigger bug was diagnosed and fixed successfully in the same session, repeated handoff suppression is a deterministic hypothesis with no evidence of wasted work, and the La Chica Sola change is a planned content change rather than a failure.'
+  review_after: 2026-12-08T15:16:25.342347+00:00
+  reviewed_at: 2026-11-24T15:16:25.342347+00:00
+  run_id: sirun_9dc78dd568644e9da031a8765bc6b407

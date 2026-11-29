@@ -1,0 +1,5 @@
+name: "offers"
+title: "Diseño de ofertas"
+description: "Arma y mejora lo que realmente se vende: ecuación de valor, bonos, garantías, escasez real, nombre y forma de pago. Úsala cuando Odismar quiera crear una oferta, convertir un servicio en producto con nombre o entender por qué algo no se vende."
+category: "Work and knowledge"
+include_in_prompt: true

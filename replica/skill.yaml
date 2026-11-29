@@ -1,0 +1,5 @@
+name: "replica"
+title: "Clonar una app y hacerla tuya"
+description: "Clona cualquier app en 11 fases, de estudiarla a lanzarla con marca propia, en estilo sala limpia y sin copiar código, logo ni contenido, usando el repositorio Replica copiado en el espacio de trabajo."
+category: "Work and knowledge"
+include_in_prompt: true

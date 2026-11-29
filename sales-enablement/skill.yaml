@@ -1,0 +1,5 @@
+name: "sales-enablement"
+title: "Material de ventas"
+description: "Crea cotizaciones, one-pagers, respuestas a objeciones, guiones de consulta y propuestas para vender herrería, tatuajes y guías. Úsala cuando Odismar pida material para vender, una presentación para un cliente o qué responder cuando le dicen que está caro."
+category: "Work and knowledge"
+include_in_prompt: true

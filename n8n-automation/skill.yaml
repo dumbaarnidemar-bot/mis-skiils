@@ -1,0 +1,5 @@
+name: "n8n-automation"
+title: "Automatización con n8n para El Peso Rinde Más"
+description: "Automatiza las tareas repetidas del proyecto de finanzas en Facebook con n8n, con flujos probados, costos claros y aprobación humana antes de publicar."
+category: "Work and knowledge"
+include_in_prompt: true

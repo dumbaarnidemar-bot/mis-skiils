@@ -1,0 +1,26 @@
+name: photo_text_and_live_site_check
+title: Photo Text and Live Site Check
+description: Verify text in a photo letter by letter before regenerating it and verify a fix on the exact live URL after deploying a site.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message acaf689e (2026-11-21T00:54:47, user correction on CASA BEL second L)
+  - 'message 887afc13 (2026-11-21T00:57:23, user: still two N)'
+  - message 29167a72 (2026-11-21T01:09:50, Casablanca with one n)
+  - messages 2026-11-21T00:41:46, 00:56:15, 00:58:01 (assistant claimed photo cropped, reverted to 7 letters, admitted uploading to a test copy while the shown link was the old version)
+  - 'MEMORY.md: el cartel de la pared dice CASA BEL con una sola L (en Airbnb sigue Casa Bell con dos L)'
+  - ~/workspace/custom-skills/gimp-photo-editing/SKILL.md
+  - ~/workspace/custom-skills/krita-photo-editing/SKILL.md
+  - ~/workspace/custom-skills/tiktok_nicho_odismar/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No repeat correction by Odismar about invented or altered text in a photo or sign, or about a fix visible only in a test copy and not on the live URL, in the next 14 days of photo or site work, and each photo with text and each site fix is verified against the source and the live URL before it is shown.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-11-21 the Casa Bell sign was corrected three times in about half an hour: the assistant added a second L to CASA BEL, claimed the photo was cropped, reverted to 7 letters, was told the proposal still had two Ns, and admitted it had been uploading to a test copy while the link shown was the old version. The standing never-invent rule and the gimp_photo_editing and krita_photo_editing skills already say never invent details and compare the final image with the original, but they are tool-specific to GIMP and Krita and were not the route used here, which was Canva enhancement plus an Astryx build, and neither prescribes transcribing and counting the letters in a sign before regenerating it or verifying a fix only on the exact live URL. This narrow cross-tool skill adds those two checks. Other candidates were rejected: the TikTok tag-the-source rule from 2026-11-21T13:43 was verified by reading the managed tiktok_nicho_odismar SKILL.md and is already in it, the GitHub repo visibility friction and the Dia 12 currency mismatch were single instances with the latter already handled by the established flag-once-then-accept pattern, the 120 terminal tool failures carry no detail tying them to a reusable method, the six repeated_handoff_suppression candidates are objective cadence policy not a skill method, and with only 1 active learned skill no consolidation is called for.'
+  review_after: 2026-12-05T15:06:23.534613+00:00
+  reviewed_at: 2026-11-21T15:06:23.534613+00:00
+  run_id: sirun_af11d502c260499095d4ed655a79cf1a

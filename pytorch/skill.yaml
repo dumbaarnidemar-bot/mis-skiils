@@ -1,0 +1,5 @@
+name: "pytorch"
+title: "PyTorch: tensores y redes neuronales"
+description: "Usa PyTorch instalado localmente (torch 2.15.0+cpu, CPU) para tensores, redes neuronales y autograd, y como base de Transformers, LlamaFactory y torchtune."
+category: "Work and knowledge"
+include_in_prompt: true

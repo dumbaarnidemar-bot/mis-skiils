@@ -1,0 +1,5 @@
+name: "schema"
+title: "Datos estructurados y schema markup"
+description: "Escribe y valida JSON-LD (schema.org) para que las páginas muestren resultados enriquecidos en Google: FAQ, artículos, productos, negocio local y migas de pan."
+category: "Work and knowledge"
+include_in_prompt: true

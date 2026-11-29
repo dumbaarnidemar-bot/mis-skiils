@@ -1,0 +1,5 @@
+name: "product-marketing"
+title: "Marketing de producto: documento de contexto"
+description: "Crea y actualiza el documento de contexto de marketing (posicionamiento, público, diferenciación, voz de marca) que las demás skills de marketing leen antes de trabajar. Úsala al inicio de un proyecto nuevo y cuando haya que actualizar el posicionamiento."
+category: "Work and knowledge"
+include_in_prompt: true

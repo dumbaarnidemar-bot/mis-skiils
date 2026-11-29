@@ -1,0 +1,5 @@
+name: "onboarding"
+title: "Optimización de onboarding y activación"
+description: "Lleva al usuario a su momento ¡ajá! lo antes posible: flujo post-registro, checklist, estados vacíos, correos y reactivación de usuarios estancados."
+category: "Work and knowledge"
+include_in_prompt: true

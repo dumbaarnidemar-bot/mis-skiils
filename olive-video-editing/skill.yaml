@@ -1,0 +1,5 @@
+name: "olive-video-editing"
+title: "Edición de video con Olive"
+description: "Edita Reels verticales de 30 a 60 segundos con Olive, sin publicar nada sin aprobación y sin inventar cifras ni hechos, usando el repositorio Olive copiado en el espacio de trabajo."
+category: "Work and knowledge"
+include_in_prompt: true
